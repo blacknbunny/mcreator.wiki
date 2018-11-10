@@ -1,6 +1,9 @@
-````
+```
 python mcreator.py -rsg console
 
+```
+
+```
 creator > set LHOST 192.168.0.101
 
 LHOST = 192.168.0.101
