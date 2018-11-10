@@ -24,7 +24,7 @@ run                                       # Creates the encoded reverse_shell fi
 exit                                      # Exits from the script
 ```
 
-**
+***
 
 ### show reverse_shells
 **Shows a list of reverse shells**
@@ -41,7 +41,7 @@ Both :
 java                                      #  OS : Windows&Linux (x86_64) Type : Command line, File type : *.jar
 ```
 
-**
+***
 
 ### show techniques
 **Shows a list of techniques that can bypass anti-viruses**
@@ -55,4 +55,28 @@ creator > show techniques
 (2)   : toomuchmem
 
 (3)   : increment
+```
+
+***
+
+### Sets
+**Sets enviroments to create reverse shells**
+```
+Sets :
+
+set reverse_shell [powershell, python ..] # Sets Reverse Shell
+set LHOST [ip]                            # Sets Local Host
+set LPORT [port]                          # Sets Local Port
+set encode [encode_type]                  # Sets Encode Type Of Reverse Shell
+```
+
+***
+
+### Others
+**Afters sets you can start to create reverse shell with (run) command or you can use (exit) command to exit from tool**
+```
+Others:
+
+run                                       # Creates the encoded reverse_shell file if set options is right
+exit                                      # Exits from the script
 ```
