@@ -8,4 +8,4 @@ Linux :
 python                                    #  OS : Linux(x86, x86_64), Type : Command line, File type : *.py
 ```
 
-**mcreator generating powershell as hidden processed. You can only use techniques for windows reverse shells.**
+mcreator generating powershell as hidden processed. **You can only use techniques for windows reverse shells.**
