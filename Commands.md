@@ -24,7 +24,7 @@ run                                       # Creates the encoded reverse_shell fi
 exit                                      # Exits from the script
 ```
 
-***
+**
 
 ### show reverse_shells
 **Shows a list of reverse shells**
@@ -41,7 +41,7 @@ Both :
 java                                      #  OS : Windows&Linux (x86_64) Type : Command line, File type : *.jar
 ```
 
-***
+**
 
 ### show techniques
 **Shows a list of techniques that can bypass anti-viruses**
