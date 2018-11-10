@@ -1,5 +1,5 @@
 ### show help 
-**Shows help menu for showing lists of (reverse shells, techniques, encode types)**
+**Shows a help menu for listing (reverse shells, techniques, encode types)**
 ```
 creator > show help
 
