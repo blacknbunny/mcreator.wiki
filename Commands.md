@@ -22,7 +22,6 @@ Others:
 
 run                                       # Creates the encoded reverse_shell file if set options is right
 exit                                      # Exits from the script
-
 ```
 
 ### show reverse_shells
@@ -38,4 +37,18 @@ python                                    #  OS : Linux(x86, x86_64), Type : Com
 
 Both :
 java                                      #  OS : Windows&Linux (x86_64) Type : Command line, File type : *.jar
+```
+
+### show techniques
+**Shows a list of techniques that can bypass anti-viruses**
+```
+creator > show techniques
+
+(0)   : Don't want to use any technique
+
+(1)   : strstr # Default
+
+(2)   : toomuchmem
+
+(3)   : increment
 ```
