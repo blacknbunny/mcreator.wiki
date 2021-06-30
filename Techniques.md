@@ -2,7 +2,7 @@
 
 ```
 creator > show techniques
-
+****
 (0)   : Don't want to use any technique
 
 (1)   : strstr # Default
